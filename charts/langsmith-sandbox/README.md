@@ -131,6 +131,8 @@ The Ingress routes only `/internal/SandboxHost/` (host RPCs) and `/guest-operati
 | juicefsFormatJob.securityContext.allowPrivilegeEscalation | bool | `false` |  |
 | juicefsFormatJob.securityContext.capabilities.drop[0] | string | `"ALL"` |  |
 | juicefsFormatJob.tolerations | list | `[]` |  |
+| juicefsFormatJob.volumeMounts | list | `[]` |  |
+| juicefsFormatJob.volumes | list | `[]` |  |
 | nameOverride | string | `""` | Provide a name in place of `langsmith-sandbox`. |
 | namespace | string | `""` | Namespace to install into. Defaults to the Helm release namespace. |
 | proxyCa.existingSecretName | string | `""` | Existing TLS Secret containing tls.crt and tls.key. |
